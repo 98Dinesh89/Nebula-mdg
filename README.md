@@ -199,7 +199,7 @@ npm install
 npm run dev -- --host
 
 ```
-open the Network URL
+open the Network URL.
 open the same in another device connected with the same wifi
 
 wifi network/data (not the wifi) can be turned off once the url are open.
